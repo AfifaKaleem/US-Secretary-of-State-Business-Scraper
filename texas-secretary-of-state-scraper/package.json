@@ -1,0 +1,14 @@
+{
+  "name": "texas-secretary-of-state-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Texas franchise tax account status search results for companies_progress.csv",
+  "main": "texas-secretary-of-state-scraper.js",
+  "scripts": {
+    "start": "node texas-secretary-of-state-scraper.js",
+    "scrape": "node texas-secretary-of-state-scraper.js",
+    "scrape:details": "node scrape-texas-detail-links.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.59.1"
+  }
+}

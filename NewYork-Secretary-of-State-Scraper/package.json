@@ -1,0 +1,33 @@
+{
+  "name": "ny-secretary-of-state-scraper",
+  "version": "1.0.0",
+  "description": "New York Secretary of State Business Entity Scraper",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "scrape": "node scraper.js",
+    "dev": "node scraper.js --dev",
+    "headless": "node scraper.js --headless",
+    "debug": "node --inspect-brk scraper.js",
+    "validate": "node validate.js",
+    "batch": "node batch-processor.js",
+    "test": "node validate.js"
+  },
+  "keywords": [
+    "scraper",
+    "ny",
+    "secretary-of-state",
+    "business-entities"
+  ],
+  "author": "Beladed Marketing Automation",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "csv-parser": "^3.0.0",
+    "fs-extra": "^11.2.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

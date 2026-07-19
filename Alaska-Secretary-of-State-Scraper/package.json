@@ -1,0 +1,25 @@
+{
+  "name": "alaska-secretary-of-state-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for Alaska Secretary of State business entities",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --watch main.js"
+  },
+  "keywords": [
+    "scraper",
+    "alaska",
+    "business"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "csv-writer": "^1.6.0",
+    "moment": "^2.29.4",
+    "puppeteer": "^24.40.0",
+    "winston": "^3.11.0"
+  }
+}
